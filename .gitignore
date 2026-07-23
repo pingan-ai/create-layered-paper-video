@@ -1,0 +1,9 @@
+.DS_Store
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+assets/remotion-template/out/*
+!assets/remotion-template/out/review/
+assets/remotion-template/out/review/*
+!assets/remotion-template/out/review/.gitkeep

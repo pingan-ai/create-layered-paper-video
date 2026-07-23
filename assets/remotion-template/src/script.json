@@ -1,0 +1,72 @@
+{
+  "title": "盛唐长安",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "music": "audio/music.wav"
+  },
+  "scenes": [
+    {
+      "id": "wide",
+      "start": 0,
+      "duration": 180,
+      "background": "assets/plates/tang-wide-bg.png",
+      "backgroundPosition": "center center",
+      "palette": "ivory",
+      "eyebrow": "长安 · CHANG'AN",
+      "title": "盛唐都会",
+      "voice": "audio/voice-wide.wav",
+      "captions": [
+        {"start": 18, "end": 164, "text": "公元七世纪，长安成为世界上最繁盛的都城之一。"}
+      ],
+      "layers": [
+        {"id": "rear-left", "src": "assets/layers/attendant.png", "role": "tertiary", "x": 1120, "y": 316, "width": 208, "z": 12, "delay": 42, "enterFrom": "right", "opacity": 0.72},
+        {"id": "rear-right", "src": "assets/layers/official.png", "role": "tertiary", "x": 1390, "y": 342, "width": 210, "z": 13, "delay": 54, "enterFrom": "right", "opacity": 0.72, "flipX": true},
+        {"id": "emperor", "src": "assets/layers/emperor.png", "role": "primary", "x": 270, "y": 120, "width": 580, "z": 44, "delay": 12, "enterFrom": "left", "sfx": "audio/impact.wav"},
+        {"id": "attendant-left", "src": "assets/layers/attendant.png", "role": "secondary", "x": 82, "y": 430, "width": 260, "z": 33, "delay": 30, "enterFrom": "left", "sfx": "audio/whoosh.wav"},
+        {"id": "attendant-right", "src": "assets/layers/attendant.png", "role": "secondary", "x": 895, "y": 436, "width": 252, "z": 35, "delay": 38, "enterFrom": "right", "flipX": true, "sfx": "audio/whoosh.wav"}
+      ]
+    },
+    {
+      "id": "tribute",
+      "start": 180,
+      "duration": 270,
+      "background": "assets/plates/tang-close-bg.png",
+      "backgroundPosition": "center center",
+      "palette": "cinnabar",
+      "eyebrow": "万邦 · TRIBUTE",
+      "title": "四方来朝",
+      "voice": "audio/voice-tribute.wav",
+      "captions": [
+        {"start": 16, "end": 132, "text": "来自四方的使节，带着贡礼穿过长安城门。"},
+        {"start": 132, "end": 254, "text": "万邦来朝，成为盛唐最鲜明的图景。"}
+      ],
+      "layers": [
+        {"id": "rear-a", "src": "assets/layers/attendant.png", "role": "tertiary", "x": 120, "y": 330, "width": 215, "z": 12, "delay": 46, "enterFrom": "left", "opacity": 0.68},
+        {"id": "rear-b", "src": "assets/layers/attendant.png", "role": "tertiary", "x": 1490, "y": 334, "width": 215, "z": 13, "delay": 58, "enterFrom": "right", "opacity": 0.68, "flipX": true},
+        {"id": "bow-left", "src": "assets/layers/official.png", "role": "secondary", "x": 345, "y": 420, "width": 315, "z": 31, "delay": 30, "enterFrom": "left", "sfx": "audio/whoosh.wav"},
+        {"id": "bow-right", "src": "assets/layers/official.png", "role": "secondary", "x": 1260, "y": 420, "width": 315, "z": 32, "delay": 38, "enterFrom": "right", "flipX": true, "sfx": "audio/whoosh.wav"},
+        {"id": "envoy", "src": "assets/layers/envoy.png", "role": "primary", "x": 700, "y": 140, "width": 510, "z": 48, "delay": 10, "enterFrom": "bottom", "sfx": "audio/impact.wav"}
+      ]
+    },
+    {
+      "id": "end",
+      "start": 450,
+      "duration": 180,
+      "background": "assets/plates/tang-wide-bg.png",
+      "backgroundPosition": "center center",
+      "palette": "ivory",
+      "eyebrow": "纸片分层动画",
+      "title": "每一层，都有叙事位置",
+      "voice": "audio/voice-end.wav",
+      "captions": [
+        {"start": 16, "end": 170, "text": "背景、人物、前景各自运动，纸片才真正有了层次。"}
+      ],
+      "layers": [
+        {"id": "end-emperor", "src": "assets/layers/emperor.png", "role": "secondary", "x": 100, "y": 360, "width": 300, "z": 31, "delay": 18, "enterFrom": "left"},
+        {"id": "end-envoy", "src": "assets/layers/envoy.png", "role": "secondary", "x": 1510, "y": 350, "width": 300, "z": 32, "delay": 24, "enterFrom": "right", "flipX": true}
+      ]
+    }
+  ]
+}
