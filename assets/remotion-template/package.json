@@ -1,0 +1,20 @@
+{
+  "name": "layered-paper-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "compositions": "remotion compositions src/index.ts",
+    "render": "remotion render src/index.ts PaperVideo out/final.mp4 --codec h264 --audio-codec aac --overwrite",
+    "still": "remotion still src/index.ts PaperVideo out/review/still.png --frame=330 --overwrite"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.494",
+    "@remotion/media": "4.0.494",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "remotion": "4.0.494",
+    "typescript": "5.9.3"
+  }
+}

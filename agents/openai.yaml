@@ -1,0 +1,4 @@
+interface:
+  display_name: "分层纸片视频"
+  short_description: "Create layered paper-collage videos with narrative depth"
+  default_prompt: "Use $create-layered-paper-video to turn my topic or script into a layered paper-collage video and render a verified MP4."
